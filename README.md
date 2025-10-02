@@ -209,3 +209,7 @@ const raySo = new RaySo({ theme: 'sunset' })
 
 -   The source is [ray.so](https://ray.so) website.
 -  [s0ftik3](https://github.com/s0ftik3/) for the original project.
+
+## Cat Image
+
+![Cat on Snow](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Felis_catus-cat_on_snow.jpg/960px-Felis_catus-cat_on_snow.jpg)
